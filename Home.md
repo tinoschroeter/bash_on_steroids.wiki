@@ -310,6 +310,7 @@ env > /tmp/Environment_Variables
 [Bash Cheatsheet ++](https://devhints.io/bash)
 
 [Learn Bash in X minutes](https://learnxinyminutes.com/docs/bash/)
+
 [commandlinefu](https://www.commandlinefu.com/commands/browse)
 
 [Wiki Bash Hackers](http://wiki.bash-hackers.org/)
