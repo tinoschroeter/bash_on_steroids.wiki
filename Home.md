@@ -274,7 +274,14 @@ $sudo visudo
 ```
 and put this to your sudoers file "www-data ALL=(ALL) NOPASSWD: ALL"
 
-##Environment Variables
+## disable PrivateTmp Apache2.4
+```sh
+sed -i 's/true/false/g' /etc/systemd/system/multi-user.target.wants/apache2.service
+systemctl daemon-reload
+service apache2 restart
+```
+
+## Environment Variables
 ```
 DOCUMENT_ROOT 	The root directory of your server
 HTTP_COOKIE 	The visitor's cookie, if one is set
