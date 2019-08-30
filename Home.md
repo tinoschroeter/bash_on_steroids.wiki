@@ -1,7 +1,5 @@
 # Welcome to the bash on steroids wiki!
 
-# under construction 
-
 ### list example_
 ```sh
 
