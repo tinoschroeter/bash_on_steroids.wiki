@@ -193,7 +193,7 @@ Put this in your header of all protected pages
 </form>
 <?bash
 read && read disposition && read ctype && read
-size=$((HTTP_CONTENT_LENGTH-a))
+size=$((CONTENT_LENGTH-a))
 
 eval `echo "${disposition}"|sed 's/\r$//'|cut -d';' -f3`
 
